@@ -6,6 +6,9 @@ This wiki is the main source of documentation for developers working with (or co
 
 ### Tutorial
 * Quick Start Guide
+  * [Windows + Visual Studio](https://github.com/BioRoboticsUNAM/Robotics/wiki/Quick-Start-Guide-(Visual-Studio))
+  * Windows / Linux + MonoDevelop
+  * Linux + Mono
 * Basic concepts
   * System architecture
   * Commands, responses and Command executers
