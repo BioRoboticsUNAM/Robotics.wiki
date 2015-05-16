@@ -4,14 +4,14 @@ The Robotics Library is an Api for the Blackboard written in C#. The Robotics im
 
 This wiki is the main source of documentation for developers working with (or contributing to) the Robotics Library project. If this is your first time hearing about Robotics Library, we recommend starting with the Blackboard wiki.
 
-# Tutorial
+### Tutorial
 * Quick Start Guide
 * Basic concepts
   * System architecture
   * Commands, responses and Command executers
   * Shared variables
 
-# API Documentation
+### API Documentation
 * Robotics.API
   * AsyncCommandExecuter
   * BaseMessage
@@ -23,6 +23,6 @@ This wiki is the main source of documentation for developers working with (or co
   * IMessageSource
   * Module 
 
-# Blackboard APIs written in other languages
+### Blackboard APIs written in other languages
 * [pyRobotics](http://github.com/BioRoboticsUNAM/pyRobotics) - A Blackboard API written in python
 * [uRobotics](http://github.com/BioRoboticsUNAM/uRobotics) - A Blackboard API written in C++
