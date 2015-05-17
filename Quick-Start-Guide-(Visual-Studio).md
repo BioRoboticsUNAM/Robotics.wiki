@@ -1,7 +1,7 @@
 The following tutorial will guide you in the process of creating a new module which will connect to the Blackboard. This procedure shouldn't take longer than 5 minutes.
 
-## Prerrequisites
-This tutorial asumes you have the following:
+## Prerequisites
+This tutorial assumes you have the following:
 * A computer running Microsoft Windows XP (or later)
 * Microsoft .NET Framework 3.5 installed
 * A running copy of Microsoft Visual C# Express or Microsoft Visual Studio 2008 (or later).
@@ -16,7 +16,7 @@ This section explains how to **create a new Solution** in Visual Studio. If you 
   4. In the `Browse`tab, locate and select the `Robotics.dll` file, in order to add it to the project.
 
 ## Coding the Module
-At this point, you should be looking a codefile with somethin like this
+At this point, you should be looking a code file with something like this
 
 ```C#
 using System;
