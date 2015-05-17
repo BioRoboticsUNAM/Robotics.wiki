@@ -1,5 +1,5 @@
-## Full code files
-
+## Code files
+The code shown below is the program of the Quick Start Guide.
 ### Program.cs
 ```C#
 /**
@@ -36,6 +36,7 @@ namespace TestModule
 ```
 
 ### Blackboard.xml
+The code shown below is an example Xml configuration the blackboard will use to setup the modules of the quick start guide
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <blackboard version="1.0">
