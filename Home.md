@@ -5,12 +5,12 @@ The Robotics Library is an Api for the Blackboard written in C#. The Robotics im
 This wiki is the main source of documentation for developers working with (or contributing to) the Robotics Library project. If this is your first time hearing about Robotics Library, we recommend starting with the Blackboard wiki.
 
 ### Tutorial
-* Quick Start Guid
-  * Step 1: Setup the Environment
-  * Step 2: Create a Solution
-  * Step 3: Write the program
-  * Step 4: Build & Run
-  * Misc: Example files
+* Quick Start Guide
+  * [Step 1: Setup the Environment](https://github.com/BioRoboticsUNAM/Robotics/wiki/Quick-Startup-Guide---Step1:-Setup-the-Environment)
+  * [Step 2: Create a Solution](https://github.com/BioRoboticsUNAM/Robotics/wiki/Quick-Start-Guide---Step-2:-Create-a-Solution)
+  * [Step 3: Write the program](https://github.com/BioRoboticsUNAM/Robotics/wiki/Quick-Start-Guide---Step-3:-Write-the-program)
+  * [Step 4: Build & Run](https://github.com/BioRoboticsUNAM/Robotics/wiki/Quick-Start-Guide---Step-4:-Build-&-Run)
+  * [Misc: Example files](https://github.com/BioRoboticsUNAM/Robotics/wiki/Quick-Start-Guide---Example-files)
 * Basic concepts
   * System architecture
   * Commands, responses and Command executers
