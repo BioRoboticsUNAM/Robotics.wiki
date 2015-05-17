@@ -38,6 +38,7 @@ namespace TestModule
 ### Blackboard.xml
 The code shown below is an example Xml configuration the blackboard will use to setup the modules of the quick start guide
 ```XML
+<!-- blk.xml //-->
 <?xml version="1.0" encoding="UTF-8"?>
 <blackboard version="1.0">
 
