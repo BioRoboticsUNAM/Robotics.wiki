@@ -74,4 +74,6 @@ The second line creates the command object which will be sent to the Blackboard 
 
 The third line request the module to send the command to the Blackboard and wait for a response. For this purpose, three parameters are required: 1) the command to be sent, 2) the maximum amount of time the module will wait for a response, and 3) a reference where the obtained response will be stored. Notice that the `SendAndWait` function is inside an `if` statement, since it will return false when the command is unknown for the blackboard or when the specified time elapses. The rest of the lines just print the output.
 
+You may find the complete code file [here](https://github.com/BioRoboticsUNAM/Robotics/wiki/Quick-Start-Guide---Example-files)
+
 [Next step: Build & Run](https://github.com/BioRoboticsUNAM/Robotics/wiki/Quick-Start-Guide---Step-4:-Build-&-Run).
