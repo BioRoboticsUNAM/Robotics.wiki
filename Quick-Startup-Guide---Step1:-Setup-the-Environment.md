@@ -20,13 +20,13 @@ If you are running a Windows system you have two options: using the Microsoft .N
     * [Visual C# 2008 Express](http://go.microsoft.com/?linkid=7729278)
     * [Visual Studio 2013 Express](https://www.visualstudio.com/en-us/products/free-developer-offers-vs.aspx)
 
-[Next Step: Create a Solution (Visual Studio)]()
+[Next Step: Create a Solution (Visual Studio)](https://github.com/BioRoboticsUNAM/Robotics/wiki/Quick-Start-Guide---Step-2:-Create-a-Solution#using-microsoft-visual-studio-on-a-windows-computer)
 
 #### Installing Mono and Mono Develop
   1. Download and install the latest release of Mono from [here](http://www.mono-project.com/download/#download-win)
   2. Download and install the latest version of MonoDevelop from [here](http://www.monodevelop.com/download/)
 
-[Next Step: Create a Solution (MonoDevelop)]()
+[Next Step: Create a Solution (MonoDevelop)](https://github.com/BioRoboticsUNAM/Robotics/wiki/Quick-Start-Guide---Step-2:-Create-a-Solution#using-monodevelop)
 
 ### Ubuntu Linux
 If you are running a Ubuntu Linux system you must install Mono. Installing MonoDevelop is optional but highly advised, however, you can always code using your preferred editor and build with your custom building tools.
@@ -46,4 +46,4 @@ sudo apt-get install monodevelop-latest
 
 You may also visit [MonoDevelop website]http://www.monodevelop.com/download/ for further information and detailed setup explanation
 
-[Next Step: Create a Solution (MonoDevelop)]()
+[Next Step: Create a Solution (MonoDevelop)](https://github.com/BioRoboticsUNAM/Robotics/wiki/Quick-Start-Guide---Step-2:-Create-a-Solution#using-monodevelop)
