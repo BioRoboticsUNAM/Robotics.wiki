@@ -18,7 +18,7 @@ This section explains how to **create a new Solution** in Visual Studio. If you 
   4. In the `Browse` tab, locate and select the `Robotics.dll` file, in order to add it to the project.
   5. Close the dialog by clicking in the `Ok` button.
 
-[Next Step: Write the program]()
+[Next Step: Write the program](https://github.com/BioRoboticsUNAM/Robotics/wiki/Quick-Start-Guide---Step-3:-Write-the-program)
 
 ## Using MonoDevelop
 
@@ -38,9 +38,9 @@ This section explains how to **create a new Solution** in MonoDevelop. If you ar
   5. In the `.NET Assembly` tab, locate and select the `Robotics.dll` file, in order to add it to the project.
   6. Click on the `Add` button before closing the dialog by clicking in the `Ok` button.
 
-[Next Step: Write the program]()
+[Next Step: Write the program](https://github.com/BioRoboticsUNAM/Robotics/wiki/Quick-Start-Guide---Step-3:-Write-the-program)
 
 ## Using custom editor
-It is also possible to use a custom editor to code your project and pass the Robotics.dll library and all the project files directly to the compiler. This procedure is explained in [Quick Start Guide - Step 4: Build & Run]().
+It is also possible to use a custom editor to code your project and pass the Robotics.dll library and all the project files directly to the compiler. This procedure is explained in [Quick Start Guide - Step 4: Build & Run](https://github.com/BioRoboticsUNAM/Robotics/wiki/Quick-Start-Guide---Step-4:-Build-&-Run).
 
-[Next Step: Write the program]()
+[Next Step: Write the program](https://github.com/BioRoboticsUNAM/Robotics/wiki/Quick-Start-Guide---Step-3:-Write-the-program)
